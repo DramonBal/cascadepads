@@ -1,0 +1,59 @@
+body {
+    background-color: #f5f5f5; /* */
+    font-family: Arial, sans-serif;
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    width: 80%;
+    margin: 0 auto;
+}
+
+h1 {
+    color: #333;
+    text-align: center;
+}
+
+button#create-note-btn {
+    background-color: #4CAF50;
+    color: white;
+    padding: 10px 15px;
+    border: none;
+    cursor: pointer;
+    margin-bottom: 20px;
+}
+
+.notes-container {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+
+.input-box {
+    background-color: #fff;
+    padding: 15px;
+    border: 1px solid #ccc;
+    box-shadow: 2px 2px 5px rgba(0,0,0,0.2);
+    width: 200px;
+    min-height: 150px;
+    position: relative;
+    transform: rotate(-1deg); /* Added a slight rotation for cascading look */
+    /* Further rotation can be applied to individual notes via JavaScript */
+    outline: none; /* Removes the default outline when focused */
+}
+
+.input-box:nth-child(even) {
+    transform: rotate(1deg); /* Alternating rotation */
+}
+
+.delete-icon {
+    position: absolute;
+    bottom: 5px;
+    right: 5px;
+    cursor: pointer;
+    width: 20px;
+    height: 20px;
+}
+
+
